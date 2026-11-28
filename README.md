@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.svg" alt="Bee logo" width="300">
+</p>
+
 # Bee - Task Pipeline Orchestration
 
 **Bee** is a task pipeline orchestration tool written in Rust. It lets you define tasks, connect them into pipelines with automatic dependency resolution, and run them in parallel or sequentially.
