@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 440 120"
+     width="440"
+     height="120">
+  <g fill="none"
+     stroke-linecap="round"
+     stroke-linejoin="round"
+     stroke-width="13">
+    <path d="M25 27 L57 60 L25 93"
+          stroke="#FFFFFF"/>
+    <path d="M69 27 L101 60 L69 93"
+          stroke="#F5C542"/>
+  </g>
+  <text x="132" y="83"
+        fill="#FFFFFF"
+        font-family="Inter, Arial, sans-serif"
+        font-size="76"
+        font-weight="650"
+        letter-spacing="-4">bee</text>
+</svg>
